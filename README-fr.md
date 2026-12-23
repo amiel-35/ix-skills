@@ -42,7 +42,7 @@
 
 Skills de knowledge-work atomiques — portables sur Claude, GPT, Gemini, mystaffy.
 
-38 skills en 4 catégories (2 en draft). Chaque skill encode un **processus cognitif**, pas une expertise métier. Les skills métier (RH, juridique, finance, achats, produit, tech) sont dans [ix-recipes](https://github.com/amiel-35/ix-recipes), qui s'appuie sur ces atomes.
+39 skills en 4 catégories (2 en draft). Chaque skill encode un **processus cognitif**, pas une expertise métier. Les skills métier (RH, juridique, finance, achats, produit, tech) sont dans [ix-recipes](https://github.com/amiel-35/ix-recipes), qui s'appuie sur ces atomes.
 
 ---
 
@@ -78,7 +78,7 @@ c'est ce qui le rend greppable et testable.
 Cliquer sur une catégorie pour la déplier.
 
 <details>
-<summary><b>🧠 Cognitif — atomes de processus</b> — 18 skills</summary>
+<summary><b>🧠 Cognitif — atomes de processus</b> — 19 skills</summary>
 
 
 Opérations primitives sur un contenu, un problème ou une décision. Chaque skill encode un seul geste cognitif — ils sont conçus pour se chaîner, pas se substituer.
@@ -95,6 +95,7 @@ Opérations primitives sur un contenu, un problème ou une décision. Chaque ski
 | `research` | Construire un socle factuel sourcé avant toute décision | Sources obligatoires en mode standard et approfondi — le mode `flash` répond sur la seule mémoire du modèle |
 | `synthese` | Condenser un long contenu en synthèse actionnable | Compression avec perte — le détail est sacrifié intentionnellement |
 | `decomposer` | Structurer un problème complexe en sous-problèmes actionnables | Les dépendances entre sous-problèmes sont identifiées, pas masquées |
+| `affinity-mapping` | Regrouper des éléments en vrac (idées, verbatims, post-it) en groupes qui naissent des éléments, ou les trier dans des catégories fournies — `open`, `closed`, `hybrid` | Chaque élément est gardé, une seule fois, tel quel — **ne condense pas** (voir `synthese`) **et ne classe pas** (voir `prioritize`) |
 | `revue-feedback` | Évaluer un feedback avant de l'accepter ou le refuser | Évalue une critique reçue — pas votre propre artifact |
 | `fact-check` | Vérifier un texte contre des preuves de référence, affirmation par affirmation — confirmée, contredite, absente de la source, non vérifiable | Un verdict par affirmation, chacun appuyé sur une citation exacte de la source — **la source est une entrée**, le mode `closed` ignore ce que le modèle sait |
 | `calc-check` | Recalculer chaque chiffre dérivé d'un texte — écart, taux, ratio, total, NRR, ROI — à partir des valeurs de la source, opérations écrites pas à pas — exact, écart, non recalculable, incohérent | **Une valeur absente de la source n'est jamais devinée** — le chiffre est `non recalculable` ; signale, **ne corrige pas** |

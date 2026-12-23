@@ -1,0 +1,66 @@
+{
+  "metier": [
+    "transverse"
+  ],
+  "category": "atome",
+  "params": {
+    "mode": {
+      "label": "Mode",
+      "type": "enum",
+      "required": false,
+      "default": "open",
+      "help": "open = les groupes naissent des elements ; closed = trier dans les categories fournies ; hybrid = categories fournies, nouveaux groupes admis.",
+      "values": [
+        "open",
+        "closed",
+        "hybrid"
+      ]
+    },
+    "categories": {
+      "label": "Categories",
+      "type": "text",
+      "required": false,
+      "help": "Modes closed et hybrid : les categories dans lesquelles trier, avec leur definition si elle existe."
+    },
+    "purpose": {
+      "label": "A quoi sert le regroupement",
+      "type": "text",
+      "required": false,
+      "help": "Regle le grain des groupes (quelques familles larges ou beaucoup de groupes fins). Jamais une source de categories."
+    },
+    "levels": {
+      "label": "Niveaux",
+      "type": "enum",
+      "required": false,
+      "default": "1",
+      "help": "1 = groupes seulement ; 2 = groupes puis familles de groupes.",
+      "values": [
+        "1",
+        "2"
+      ]
+    }
+  },
+  "ui": {
+    "simple_fields": [
+      "mode",
+      "categories"
+    ],
+    "advanced_fields": [
+      "purpose",
+      "levels"
+    ]
+  },
+  "execution": {
+    "supports_async": false,
+    "supports_review_gate": true,
+    "max_input_artifacts": 8,
+    "max_estimated_tokens": 24000
+  },
+  "color": "#5C3D8F",
+  "kind": "llm",
+  "launch_mode": "run",
+  "transport": "json",
+  "output_format": "markdown",
+  "enabled": true,
+  "visibility": "public"
+}

@@ -42,7 +42,7 @@
 
 Atomic knowledge-work skills — portable across Claude, GPT, Gemini, and mystaffy.
 
-38 skills in 4 categories (2 in draft). Each skill encodes a **cognitive process**, not domain expertise. Domain skills (HR, legal, finance, procurement, product, tech) live in [ix-recipes](https://github.com/amiel-35/ix-recipes), which builds on these atoms.
+39 skills in 4 categories (2 in draft). Each skill encodes a **cognitive process**, not domain expertise. Domain skills (HR, legal, finance, procurement, product, tech) live in [ix-recipes](https://github.com/amiel-35/ix-recipes), which builds on these atoms.
 
 ---
 
@@ -78,7 +78,7 @@ corpus: that is what makes it greppable and testable.
 Click a category to expand it.
 
 <details>
-<summary><b>🧠 Cognitive — core process atoms</b> — 18 skills</summary>
+<summary><b>🧠 Cognitive — core process atoms</b> — 19 skills</summary>
 
 
 Primitive operations on content, problems, and decisions. Each encodes a single cognitive move — they are designed to chain, not to replace each other.
@@ -95,6 +95,7 @@ Primitive operations on content, problems, and decisions. Each encodes a single 
 | `research` | Build a sourced factual foundation before any decision | Sources required in standard and deep mode — `flash` answers from model memory alone |
 | `synthese` | Condense long content into an actionable summary | Lossy compression — detail is intentionally discarded |
 | `decomposer` | Break a complex problem into actionable sub-problems | Dependencies between sub-problems are identified, not hidden |
+| `affinity-mapping` | Group loose items (ideas, verbatims, sticky notes) into groups that emerge from the items, or sort them into provided categories — `open`, `closed`, `hybrid` | Every item is kept, once, as given — **does not condense** (use `synthese`) **or rank** (use `prioritize`) |
 | `revue-feedback` | Evaluate feedback rigorously before accepting or rejecting it | Evaluates incoming critique — not your own artifact |
 | `fact-check` | Check a text against reference evidence, claim by claim — confirmed, contradicted, not in the source, not checkable | One verdict per claim, each backed by a verbatim quote of the source — **the source is an input**, `closed` mode ignores what the model knows |
 | `calc-check` | Recompute every derived figure of a text — variance, rate, ratio, total, NRR, ROI — from the source's values, operations written out step by step — exact, discrepancy, not recomputable, inconsistent | **A value missing from the source is never guessed** — the figure is `not recomputable`; flags, **does not correct** |

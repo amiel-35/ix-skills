@@ -4,6 +4,14 @@ Notable changes to the ix-skills corpus. Skills are versioned individually
 (semver in each skill's frontmatter); entries are grouped by date. Format
 inspired by [Keep a Changelog](https://keepachangelog.com).
 
+## 2026-12-23, plugin 4.6.0: `affinity-mapping`
+
+- `affinity-mapping` 1.0.0 (new): groups loose items (ideas, verbatims, sticky
+  notes, findings) bottom-up, names each group with a sentence and sets apart
+  what fits nowhere. Three modes: `open`, `closed`, `hybrid`. Every item is
+  kept once and quoted as given. Format validated by `build.py`; no bench
+  against the bare model recorded.
+
 ## 2026-11-02, plugin 4.5.0: `prioritize` maps hard constraints before scoring
 
 - `prioritize` 1.3.0: the method scored every item (step 5), computed the
